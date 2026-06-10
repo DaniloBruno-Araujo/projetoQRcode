@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de QR Code</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main class="container">
+        <div class="left-panel">
+            <h1>Crie seu código QR<br>em apenas alguns cliques</h1>
+            <p>Cole uma URL ou insira um texto para criar um código QR</p>
+            <input type="text" id="qrInput" placeholder="Enter text or url">
+            <button id="generateBtn" class="btn">Gerar Código QR</button>
+        </div>
+        <div class="right-panel hidden">
+            <div class="qr-container" id="qrcode">
+                <!-- QR code will be generated aqui -->
+            </div>
+            <button id="downloadBtn" class="btn btn-full">Download</button>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
